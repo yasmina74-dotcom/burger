@@ -1,0 +1,408 @@
+/* body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.menu a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: black;
+}
+
+.demo {
+    padding: 8px 15px;
+    border: 1px solid #0b4f45;
+    background: white;
+}
+
+
+.main {
+    display: flex;
+    justify-content: space-between;
+    padding: 60px 40px;
+}
+
+.text h1 {
+    font-size: 48px;
+    color: #0b4f45;
+}
+
+.main-btn {
+    padding: 10px 20px;
+    background: #0b4f45;
+    color: white;
+    border: none;
+}
+
+.images {
+    display: flex;
+    gap: 15px;
+    position: relative;
+}
+
+
+.photo:first-child {
+    width: 220px;
+}
+
+.photo {
+    width: 120px;
+    height: auto;
+}
+
+.images::after {
+    content: "";
+    width: 35px;
+    height: 35px;
+    background: purple;
+    border-radius: 50%;
+    position: absolute;
+    bottom: -25px;
+    left: 110px;
+}
+
+.footer {
+    background: #f2f2f2;
+    padding: 30px;
+}
+
+
+
+
+.section {
+    background: #144c45;
+    color: white;
+    padding-bottom: 60px;
+}
+
+.top-bar {
+    background: #b76ad7;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.subscribe {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 16px;
+}
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    padding: 60px 40px;
+}
+
+.text-block {
+    width: 50%;
+}
+
+.small-title {
+    letter-spacing: 3px;
+    font-size: 12px;
+    opacity: 0.7;
+}
+
+.text-block h2 {
+    font-size: 42px;
+    margin: 20px 0;
+}
+
+.description {
+    font-size: 14px;
+    line-height: 1.6;
+    opacity: 0.8;
+}
+
+
+.image-block {
+    width: 45%;
+}
+
+.big-photo {
+    width: 100%;
+    height: auto;
+} */ */
+
+
+
+/* БУРГЕРЫ */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.header {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    height: 100vh;
+}
+
+.fon {
+    position: absolute;
+    width: 3500px;
+    height: 3500px;
+    background-color: #ff7a00;
+    border-radius: 50%;
+    top: -3100px;
+    left: 50%;
+} 
+
+
+
+
+
+.menu {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+}
+
+
+.burgers {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    background: orange;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.burger img {
+    width: 2px;
+    height: 2px;
+}
+
+
+.section {
+    padding: 40px;
+    background: white;
+}
+
+.title {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.content {
+    display: flex;
+    gap: 30px;
+}
+
+.card {
+    width: 260px;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+
+}
+
+.cart h3{
+    margin-top: 0;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom:15px;
+    font-size:14px;
+}
+
+.total{
+    margin:15px 0;
+    font-weight:bold;
+}
+
+.order-btn{
+    width:100%;
+    padding:10px;
+    background:#ff7a00;
+    border:none;
+    border-radius:10px;
+    color:white;
+    cursor:pointer;
+}
+
+.products{
+    display: flex;
+    gap:20px;
+    flex:1;
+}
+
+
+
+.menu2{
+display: flex ;
+flex-wrap: wrap;
+
+}
+
+.card{
+    background:white;
+    padding:15px;
+    border-radius:15px;
+    font-size: 24px;
+   
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+.card h4{
+    margin:10px 0 5px;
+}
+
+.footer{
+    margin-top:60px;
+    padding:30px 40px;
+    background:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.footer small{
+    display:block;
+    margin-top:5px;
+    color:gray;
+}
+
+
+
+.contener {
+    display: flex;
+}
+
+
+
+
+.img{
+    display: block;
+
+}
+
+
+.burgers2{
+
+display: flex;
+align-items: center;
+gap: 16px;
+margin-top: 24px;
+
+}
+
+
+
+
+.modal {
+background-color: green;
+border-radius: 24px;
+width: 684px;
+display: none;
+background-color: rgba(0, 0, 0, 0.5);
+
+
+}
+
+
+.modal-content{
+padding: 24px;
+
+
+}
+
+ 
+.icon{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+
+
+
+
+
+/* ЧАСЫ */
+
+/* .clock {
+    width: 450px;
+    background-color: black;
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+
+}
+
+
+.inside {
+    width: 100%;
+    background-color: black;
+    padding: 35px 0;
+    text-align: center;
+}
+
+
+.days-of-week {
+    color: rgb(62, 62, 62);
+    display: flex;
+    justify-content:center;
+    gap: 10px;
+    font-size: 1rem;
+
+}
+.active {
+    color: aliceblue;
+
+}
+
+.time {
+    font-size: 2.5em;
+    margin-top: 10px;
+}
+
+#ampm {
+    font-size: 1.5rem;
+}
+
+.date {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 35px;
+
+}
+
+.icon i {
+    width: 30px;
+    height: 30px;
+
+} */
+
