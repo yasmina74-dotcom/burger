@@ -220,19 +220,19 @@
 
 
 
-const hrs = document.getElementById("hour");
+// const hrs = document.getElementById("hour");
 
-const min = document.getElementById("min");
+// const min = document.getElementById("min");
 
-const sec = document.getElementById("sekund");
+// const sec = document.getElementById("sekund");
 
-const data = document.getElementById("data")  
+// const data = document.getElementById("data")  
 
-setInterval(()=>{
-    const currentYear = new Date();
+// setInterval(()=>{
+//     const currentYear = new Date();
 
-    hrs.innerHTML = currentYear.getHours();
-    min.innerHTML = currentYear.getMinutes();
-    sec.innerHTML = currentYear.getSeconds();
-    data.innerHTML = currentYear.getDate()
-}, 1000)
+//     hrs.innerHTML = currentYear.getHours();
+//     min.innerHTML = currentYear.getMinutes();
+//     sec.innerHTML = currentYear.getSeconds();
+//     data.innerHTML = currentYear.getDate()
+// }, 1000)
